@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Office Employee Management System</title>
+</head>
+<body>
+
+<div class="container mt-5">
+    <h1>Filter an Employee</h1>
+    <hr>
+    <form action="/filter_emp" method="post">
+        {% csrf_token %}
+
+        <div class="mb-2">
+            <label>First/Last Name</label>
+            <input type="text" class="form-control" name="first_name">
+
+
+            <label>Department</label>
+            <input type="text" class="form-control" name="dept">
+
+
+            <label>Role</label>
+            <input type="text" class="form-control" name="role">
+
+
+        </div>
+
+        <hr>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+    
+</div>
+
+<!-- Bootstrap JS Bundle (IMPORTANT) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
